@@ -6,7 +6,6 @@ __pycache__
 **/*.pytest_cache
 .*sw*
 .repl_history.txt
-.vscode
 wasm-pack.log
 .idea/
 extra_tests/snippets/resources
@@ -17,3 +16,5 @@ flamescope.json
 /wapm.lock
 /wapm_packages
 /.cargo/config
+config.bat
+node_modules
